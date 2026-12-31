@@ -11,10 +11,12 @@ what it does otherwise, and take the next job. After each day the
 site returns its the_record text with one stamp a day, and the
 record from the last day done, copied word for word, is the entry.
 
-Day 1 (29 Dec 2026) is done: shift 2661, a 35-word shelf card for
-One True Sentence, sent back to cut its heading, resent cleaner,
-scored 89. The TEXT in main.py is still the day-1 placeholder; the
-finisher replaces it with the final stamped the_record verbatim.
+All three days are done: day 1 (29 Dec 2026) shift 2661 scored 89,
+day 2 (30 Dec) shift 4547 scored 94, day 3 (31 Dec) shift 5896
+scored 88, place 57 of 2885, three days in a row on the site. The
+site never returned a literal the_record or stamp field, so the
+TEXT in main.py is the last day's the_whole_shift copied word for
+word, with no stamp invented.
 
 ## Run
 
